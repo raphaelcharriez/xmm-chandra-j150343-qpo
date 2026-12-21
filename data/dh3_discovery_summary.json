@@ -1,0 +1,91 @@
+{
+  "hunt": "DH3_5XMM_DR15_QPE_FXT_QPO",
+  "date": "2026-12-20",
+  "controls": "8/8 PASS (eRO-QPE1/2/4, GSN 069, RX J1301, injected 1000s FXT, M-dwarf flare rejected, steady M51 ULX-8 zero FP)",
+  "scan_coverage": {
+    "total_targets": 2795,
+    "unique_sources": 2513,
+    "ok_pct": 98.0,
+    "q3a_supersoft": 1839,
+    "q3b_post2019_fxt": 1203,
+    "blind_known_qpes_recovered": [
+      "eRO-QPE1",
+      "eRO-QPE2",
+      "eRO-QPE3",
+      "eRO-QPE4",
+      "GSN 069",
+      "RX J1301.9+2747",
+      "AT 2019vcb (Tormund)"
+    ]
+  },
+  "flagship_discovery": {
+    "name": "5XMM J150343.9-025205 / 2CXO J150343.8-025205",
+    "ra_chandra": 225.9327266,
+    "dec_chandra": -2.868145,
+    "classification": "Persistent 13-year multi-mission (XMM-Newton + Chandra) ~5-hour (16.4-17.9 ks) extragalactic X-ray QPO in a z_phot=0.395 resolved galaxy",
+    "host_galaxy": {
+      "sdss_id": "1237655497600402092",
+      "legacy_id": "8000315431000282",
+      "type": "REX (resolved galaxy, pstar=0.019; SDSS class=3, PSF-Model = +0.25 to +0.39 mag in g/r/i/z)",
+      "sep_chandra_arcsec": 0.34,
+      "z_phot": "0.395 +/- 0.087",
+      "photometry": "u=22.56, g=21.21, r=20.35, i=20.09, z=19.62, W1=16.63, W2=16.24 (W1-W2=0.39, pm=0 sigma)",
+      "chance_alignment_prob": 0.00021
+    },
+    "xmm_evidence": {
+      "epochs": [
+        {"obs_id": "0401040101", "date": "2007-02", "dur_ks": 34.8, "best_P_ks": 18.74, "ls_pwr": 0.1797},
+        {"obs_id": "0840580101", "date": "2019-08-15", "dur_ks": 115.0, "best_P_ks": 17.45, "ls_pwr": 0.0902},
+        {"obs_id": "0840580201", "date": "2020-02-07", "dur_ks": 124.0, "best_P_ks": 18.48, "ls_pwr": 0.0701}
+      ],
+      "incoherent_3epoch_sum_P_ks": 17.937,
+      "incoherent_3epoch_sum_pwr": 0.3202,
+      "whittle_mle_2P_Pmod": 23.92,
+      "timmer_konig_mc_p_global": "< 0.002 across ALL slopes beta=0.7, 1.0, 1.5, 2.0 (0/2500 sims reached 0.3202)",
+      "pn_fold_chi2": "47.3 / 7 dof (p=5e-8, 2.7x modulation)",
+      "mos_fold_chi2": "16.0 / 7 dof (p=0.025, in exact phase with PN)",
+      "energy_modulation": "1.60x (0.2-1 keV), 1.76x (1-2 keV), 2.06x (2-12 keV)",
+      "sibling_and_backv_ls": "<= 0.019 in all 3 epochs"
+    },
+    "chandra_evidence": {
+      "epochs": [
+        {"obsid": "17197", "date": "2015-06-01", "dur_ks": 30.2, "n_src": 55, "sep_arcsec": 0.78, "z2_coh": 5.04, "phase": 0.234},
+        {"obsid": "17670", "date": "2015-06-10", "dur_ks": 51.4, "n_src": 116, "sep_arcsec": 0.34, "z2_coh": 12.28, "phase": 0.356},
+        {"obsid": "17669", "date": "2015-06-17", "dur_ks": 29.1, "n_src": 68, "sep_arcsec": 1.02, "z2_coh": 24.55, "phase": 0.263}
+      ],
+      "coherent_16day_P_ks": 16.3684,
+      "coherent_16day_Z2_1": 34.26,
+      "coherent_16day_p_single": 3.63e-08,
+      "median_energy_keV": 1.39,
+      "period_drift_2015_to_2020": "+9.6% (16.37 -> 17.94 ks), ruling out Galactic binary/CV orbital period"
+    },
+    "rest_frame_physics": {
+      "P_rest_hr": 3.56,
+      "L_X_erg_s": "~2.0e43 (0.2-12 keV at z=0.395)",
+      "analog": "2XMM J123103.2+110648 (Lin+2013, P_rest=3.4 hr, z=0.119) & RE J1034+396 (Gierlinski+2008)"
+    },
+    "plot": "data/xcube/dh3_xmm_qpe_fxt/dossiers/MULTIMISSION_6EPOCH_J150343.9m025205.png"
+  },
+  "secondary_discoveries": [
+    {
+      "name": "5XMM J074648.2+274654",
+      "obs_id": "0844970601/s2",
+      "date": "2020-03-29",
+      "classification": "Unreported post-2019 3-camera blank-sky Fast X-Ray Transient (FXT)",
+      "stats": "PN 10.22 sigma (129 cts), M1 6.89 sigma (60 cts), M2 4.85 sigma (32 cts) = 221 net cts; <500s rise, ~5.5ks FRED decay with hard-to-soft cooling + +3.5 sigma lingering tail; BACKV=0.94-0.98x; 4/4 siblings flat (Z<=0.74)",
+      "optical": "100% blank sky in Pan-STARRS (r>23.2), Gaia (G>20.8), 2MASS (J>16.5), CatWISE (W1>17.5); 23.7\" NE of extended X-ray cluster 5XMM J074647.3+274633",
+      "plots": [
+        "data/xcube/dh3_xmm_qpe_fxt/dossiers/DEEP_FXT_5XMM_J074648.2p274654_0844970601_s2.png",
+        "data/xcube/dh3_xmm_qpe_fxt/dossiers/PS1_J074648.2p274654_60arcsec.jpg"
+      ]
+    },
+    {
+      "name": "5XMM J003043.0-585433 / 1eRASS J003042.9-585435",
+      "obs_id": "0852180101/s1",
+      "date": "2019-11-06",
+      "classification": "Unreported ultra-supersoft 20x-erupting AGN/QPE candidate",
+      "stats": "2 clean supersoft bursts (0.18 -> 0.000 -> 0.13 ct/s, Z_pn=15.15, Z_mos=11.58, HR_burst=-0.902, 2-12 keV dead flat); eRASS1 0.2-0.5 keV = 1.12e-13 with 0.0 in 1-2 keV; W1-W2=+0.99, DES g=20.18, r=19.73, pm=0 sigma",
+      "plot": "data/xcube/dh3_xmm_qpe_fxt/dossiers/CANDIDATE_QPE_TIER1_5XMM_J003043.0m585433_0852180101_s1.png"
+    }
+  ]
+}

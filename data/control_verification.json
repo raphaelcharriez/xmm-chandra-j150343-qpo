@@ -1,0 +1,224 @@
+{
+  "all_pass": true,
+  "results": [
+    {
+      "label": "eRO-QPE4 (Arcodia+2024)",
+      "obs_id": "0883770401",
+      "pps_srcnum": 1,
+      "iauname": "5XMM J044533.8-101204",
+      "expect": "POSITIVE_QPE",
+      "pass": true,
+      "burst_class": "QPE_REPEATING_SUPERSOFT",
+      "n_bursts": 3,
+      "med_HR_burst": -0.9923,
+      "med_HR_ss": -0.9517,
+      "max_soft_sig": 64.52,
+      "max_hard_sig": 1.85,
+      "best_z_pn": 64.21,
+      "best_z_mos": 40.46,
+      "best_ratio_pn": 70.83,
+      "best_width": 6400.0,
+      "spacings_ks": [
+        33.6,
+        52.8
+      ],
+      "audit": {
+        "tested": 3229,
+        "pn_pass": 650,
+        "mos_pass": 611,
+        "bkg_vetoed": 16
+      },
+      "elapsed_s": 3.9
+    },
+    {
+      "label": "eRO-QPE2 (Arcodia+2021)",
+      "obs_id": "0872390101",
+      "pps_srcnum": 1,
+      "iauname": "5XMM J023448.9-441932",
+      "expect": "POSITIVE_QPE",
+      "pass": true,
+      "burst_class": "QPE_REPEATING_SUPERSOFT",
+      "n_bursts": 8,
+      "med_HR_burst": -0.9761,
+      "med_HR_ss": -0.4406,
+      "max_soft_sig": 14.98,
+      "max_hard_sig": 1.31,
+      "best_z_pn": 15.01,
+      "best_z_mos": 10.25,
+      "best_ratio_pn": 10.61,
+      "best_width": 2000.0,
+      "spacings_ks": [
+        8.25,
+        9.0,
+        9.0,
+        9.0,
+        8.5,
+        9.0,
+        8.5
+      ],
+      "audit": {
+        "tested": 2211,
+        "pn_pass": 268,
+        "mos_pass": 236,
+        "bkg_vetoed": 16
+      },
+      "elapsed_s": 16.3
+    },
+    {
+      "label": "eRO-QPE1 (Arcodia+2021)",
+      "obs_id": "0861910201",
+      "pps_srcnum": 1,
+      "iauname": "5XMM J023147.1-102011",
+      "expect": "POSITIVE_QPE",
+      "pass": true,
+      "burst_class": "QPE_REPEATING_SUPERSOFT",
+      "n_bursts": 5,
+      "med_HR_burst": -0.9944,
+      "med_HR_ss": -0.9309,
+      "max_soft_sig": 92.95,
+      "max_hard_sig": 2.07,
+      "best_z_pn": 90.52,
+      "best_z_mos": 63.9,
+      "best_ratio_pn": 22.81,
+      "best_width": 6400.0,
+      "spacings_ks": [
+        2.0,
+        6.5,
+        6.5,
+        31.9
+      ],
+      "audit": {
+        "tested": 1805,
+        "pn_pass": 659,
+        "mos_pass": 626,
+        "bkg_vetoed": 27
+      },
+      "elapsed_s": 4.2
+    },
+    {
+      "label": "GSN 069 (Miniutti+2019)",
+      "obs_id": "0823680101",
+      "pps_srcnum": 1,
+      "iauname": "5XMM J011908.6-341131",
+      "expect": "POSITIVE_QPE",
+      "pass": true,
+      "burst_class": "QPE_REPEATING_SUPERSOFT",
+      "n_bursts": 2,
+      "med_HR_burst": -0.9914,
+      "med_HR_ss": -0.9495,
+      "max_soft_sig": 54.77,
+      "max_hard_sig": 2.68,
+      "best_z_pn": 47.29,
+      "best_z_mos": 34.21,
+      "best_ratio_pn": 5.7,
+      "best_width": 4000.0,
+      "spacings_ks": [
+        30.5
+      ],
+      "audit": {
+        "tested": 1266,
+        "pn_pass": 135,
+        "mos_pass": 122,
+        "bkg_vetoed": 13
+      },
+      "elapsed_s": 2.3
+    },
+    {
+      "label": "RX J1301.9+2747 (Giustini+2020)",
+      "obs_id": "0864560101",
+      "pps_srcnum": 1,
+      "iauname": "5XMM J130200.1+274658",
+      "expect": "POSITIVE_QPE",
+      "pass": true,
+      "burst_class": "QPE_REPEATING_SUPERSOFT",
+      "n_bursts": 7,
+      "med_HR_burst": -0.9957,
+      "med_HR_ss": -0.9047,
+      "max_soft_sig": 32.21,
+      "max_hard_sig": 1.57,
+      "best_z_pn": 31.67,
+      "best_z_mos": 19.47,
+      "best_ratio_pn": 10.91,
+      "best_width": 2000.0,
+      "spacings_ks": [
+        21.5,
+        10.5,
+        19.5,
+        12.0,
+        20.0,
+        14.0
+      ],
+      "audit": {
+        "tested": 3266,
+        "pn_pass": 471,
+        "mos_pass": 432,
+        "bkg_vetoed": 13
+      },
+      "elapsed_s": 4.0
+    },
+    {
+      "label": "M-dwarf Coronal Flare (J142329)",
+      "obs_id": "0861260301",
+      "pps_srcnum": 2,
+      "iauname": "5XMM J142329.1+041017",
+      "expect": "NEGATIVE_HARD_FLARE",
+      "pass": true,
+      "burst_class": "QPE_REPEATING_SOFT",
+      "n_bursts": 2,
+      "med_HR_burst": -0.8577,
+      "med_HR_ss": -0.4561,
+      "max_soft_sig": 19.16,
+      "max_hard_sig": 6.03,
+      "best_z_pn": 20.19,
+      "best_z_mos": 11.64,
+      "best_ratio_pn": 14.19,
+      "best_width": 2000.0,
+      "spacings_ks": [
+        7.5
+      ],
+      "audit": {
+        "tested": 1340,
+        "pn_pass": 44,
+        "mos_pass": 39,
+        "bkg_vetoed": 0
+      },
+      "elapsed_s": 2.9
+    },
+    {
+      "label": "Steady M51 ULX-8 Control",
+      "obs_id": "0303420101",
+      "pps_srcnum": 1,
+      "iauname": "M51_control",
+      "expect": "NEGATIVE_STEADY",
+      "pass": true,
+      "burst_class": "NONE",
+      "n_bursts": 0,
+      "med_HR_burst": null,
+      "med_HR_ss": null,
+      "max_soft_sig": null,
+      "max_hard_sig": null,
+      "best_z_pn": null,
+      "best_z_mos": null,
+      "best_ratio_pn": null,
+      "best_width": null,
+      "spacings_ks": [],
+      "audit": {
+        "tested": 1145,
+        "pn_pass": 0,
+        "mos_pass": 0,
+        "bkg_vetoed": 0
+      },
+      "elapsed_s": 3.1
+    },
+    {
+      "label": "Injected 1000s FXT (real GTIs)",
+      "expect": "POSITIVE_FXT",
+      "pass": true,
+      "burst_class": "FAST_TRANSIENT_FXT",
+      "best_z_pn": 8.4,
+      "best_z_mos": 6.89,
+      "best_ratio_pn": 23.21,
+      "med_HR_burst": -0.4033
+    }
+  ]
+}
